@@ -1,0 +1,1 @@
+/Users/ankitagarwal546/Desktop/BOOTCAMP/Decentralized-Lending-Platform/target/wasm32v1-none/release/hello_world.wasm: /Users/ankitagarwal546/Desktop/BOOTCAMP/Decentralized-Lending-Platform/contracts/hello-world/src/lib.rs
